@@ -10,3 +10,5 @@ driving 10 strips of 60 LEDs in parallel on a teststand.
 - `program_switch.sv`: button debouncing (teststand only)
 - `testbench.sv`: self-checking testbench
 - `Cmod-A7-Master.xdc`: pin constraints
+
+
